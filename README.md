@@ -44,3 +44,6 @@ Quick prediction after running the notebook: `predict_grade({...})` (see the las
 
 ## Limitations
 Small dataset (395 students, one subject, two schools); a single random split, so test metrics (79 students) are noisy; associations, not causes.
+
+##Deploy_Link
+https://synent-task8-studentperformanceprediction-chandika-whwok9mtzh9.streamlit.app/
